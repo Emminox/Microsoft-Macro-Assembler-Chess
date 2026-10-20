@@ -140,10 +140,3 @@ como *Microsoft Macro Assembler*; Include Paths y Library Directories en
 - **Comentarios:** cada procedimiento indica `Lo llama:` y cada etiqueta cuándo se
   llega a ella; cada cambio está marcado con `INICIO/FIN CAMBIO [Nombre]`.
 
-## Pendiente
-
-Replay navegable (`replay_manager.asm`), reloj y modo blitz, seguridad básica
-(credenciales, archivos y comunicación), benchmark de la estructura del tablero y
-documentación final (Justificación Arquitectónica y Registro de Cambios de Diseño).
-
-Contexto completo para continuar el desarrollo: `arChess_docs/HANDOFF.md`.
