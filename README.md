@@ -116,7 +116,7 @@ el modo local).
 | `engine_connector.asm` | Motor externo (Opción B) a través del servicio (`hint.json`) |
 | `archess_service.py` | Servicio puente Python: Firebase y API de análisis (no tiene lógica del juego) |
 
-## Cómo compilarlo en Visual Studio
+## Cómo compilarlo en Visual Studio 2026
 
 El proyecto `ajedrezVersión1.0.vcxproj` ya incluye los 10 `.asm` y está
 configurado. Solo abrir la solución, elegir **x86 / Win32** y compilar (Ctrl+Shift+B)
