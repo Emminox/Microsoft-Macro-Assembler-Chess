@@ -4,7 +4,7 @@ Proyecto de IC-3101 (Arquitectura de Computadoras, TEC). Cliente de ajedrez de
 consola en ensamblador x86 con la librería Irvine32, con partidas en línea
 sincronizadas por Firebase, modo espectador y dos motores de recomendación.
 
-## Estado actual (Incremento 4)
+## Estado actual (Finalizado)
 
 Al iniciar aparece el **menú principal**: 1) Local · 2) En línea · 3) Espectador ·
 4) Salir. Al terminar o dejar una partida se vuelve siempre a este menú.
