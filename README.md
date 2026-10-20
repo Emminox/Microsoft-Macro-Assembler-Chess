@@ -120,7 +120,7 @@ el modo local).
 
 El proyecto usa la librería **Irvine32** de Kip Irvine, autor del libro
 *Assembly Language for x86 Processors*. La librería no se incluye en este repositorio pero
-se descarga gratis desde su repositorio oficial:[github.com](https://github.com/surferkip/asmbook), enlazado en su
+se descarga gratis desde su repositorio oficial: [github.com](https://github.com/surferkip/asmbook), enlazado en su
 sitio [asmirvine.com](http://asmirvine.com).
 
 1. Entra a **https://github.com/surferkip/asmbook**.
