@@ -128,15 +128,3 @@ como *Microsoft Macro Assembler*; Include Paths y Library Directories en
 **Console**; y **Linker → Advanced → Image Has Safe Exception Handlers = No
 (`/SAFESEH:NO`)**. Solo `main.asm` termina con `END main`.
 
-## Convenciones (para la Justificación Arquitectónica y la defensa oral)
-
-- **Llamadas entre módulos:** `stdcall` vía `INVOKE`/`PROTO`. Parámetros en la pila,
-  retorno en `EAX`. El procedimiento llamado preserva `EBX, ESI, EDI, EBP`
-  (con `PROC USES ...`); `EAX, ECX, EDX` son de trabajo.
-- **Piezas:** letras FEN. Mayúscula = blancas, minúscula = negras, `0` = vacía.
-- **Índice del tablero:** `fila*8 + col`. Fila 0 = rank 8, columna 0 = file 'a'.
-- **Partición de responsabilidades (ADR2):** toda la lógica del juego está en MASM;
-  Python solo mueve datos entre los archivos locales y Firebase / la API.
-- **Comentarios:** cada procedimiento indica `Lo llama:` y cada etiqueta cuándo se
-  llega a ella; cada cambio está marcado con `INICIO/FIN CAMBIO [Nombre]`.
-
