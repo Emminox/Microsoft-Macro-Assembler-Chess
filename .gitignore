@@ -1,0 +1,27 @@
+MI_URL_FIREBASE.txt
+
+# Visual Studio: cache local, preferencias personales y resultados de compilacion
+# (el .exe y los .obj contienen la URL del Firebase personal)
+.vs/
+Debug/
+Release/
+x64/
+ajedrezV.*/
+*.obj
+*.pdb
+*.exe
+*.user
+
+# Python
+__pycache__/
+
+# Archivos que el juego genera al jugar
+game_state.json
+moves.log
+remote_moves.log
+partida.sec
+replay_plain.txt
+net_request.json
+net_response.json
+hint.json
+games_list.txt
