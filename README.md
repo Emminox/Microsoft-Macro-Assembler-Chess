@@ -116,6 +116,38 @@ el modo local).
 | `engine_connector.asm` | Motor externo (Opción B) a través del servicio (`hint.json`) |
 | `archess_service.py` | Servicio puente Python: Firebase y API de análisis (no tiene lógica del juego) |
 
+## Requisito: instalar la librería Irvine32
+
+El proyecto usa la librería **Irvine32** de Kip Irvine, autor del libro
+*Assembly Language for x86 Processors*. La librería no se incluye en este repositorio pero
+se descarga gratis desde su repositorio oficial:[github.com](https://github.com/surferkip/asmbook), enlazado en su
+sitio [asmirvine.com](http://asmirvine.com).
+
+1. Entra a **https://github.com/surferkip/asmbook**.
+2. Haz clic en el archivo **`Irvine.zip`** y luego en el botón **Download raw file**
+   (ícono de flecha hacia abajo, a la derecha).
+   - No hace falta descargar los archivos `Project32_...zip` ni `Project64_...zip`:
+     este repositorio ya trae el proyecto de Visual Studio configurado.
+3. Haz clic derecho en `Irvine.zip` → **Extraer todo...**
+4. Deja la librería en la carpeta **`C:\Irvine`**, exactamente esa ruta, porque el
+   proyecto la busca ahí. Los archivos deben quedar directamente adentro:
+   ```
+   C:\Irvine\Irvine32.inc
+   C:\Irvine\Irvine32.lib
+   C:\Irvine\SmallWin.inc
+   C:\Irvine\VirtualKeys.inc
+   ```
+   Si al extraer quedó una carpeta de más (por ejemplo `C:\Irvine\Irvine\Irvine32.inc`),
+   mueve el contenido de esa subcarpeta a `C:\Irvine`.
+5. Para comprobarlo, abre PowerShell y ejecuta:
+   ```
+   Test-Path C:\Irvine\Irvine32.inc
+   ```
+   Debe responder `True`. Si responde `False`, revisa el paso 4.
+
+> Los archivos de Irvine32 son propiedad de Kip Irvine y se usan con fines
+> educativos; no forman parte de este repositorio ni de su licencia.
+
 ## Cómo compilarlo en Visual Studio 2026
 
 El proyecto `ajedrezVersión1.0.vcxproj` ya incluye los 10 `.asm` y está
@@ -127,4 +159,5 @@ como *Microsoft Macro Assembler*; Include Paths y Library Directories en
 `C:\Irvine`; dependencias `Irvine32.lib kernel32.lib user32.lib`; SubSystem
 **Console**; y **Linker → Advanced → Image Has Safe Exception Handlers = No
 (`/SAFESEH:NO`)**. Solo `main.asm` termina con `END main`.
+
 
