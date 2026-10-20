@@ -14,7 +14,7 @@ Al iniciar aparece el **menú principal**: 1) Local · 2) En línea · 3) Espect
 - **Legalidad completa:** no se puede dejar el propio rey en jaque, mover una pieza
   clavada ni meter el rey en una casilla atacada.
 - **Reglas avanzadas obligatorias:** enroque (corto y largo), captura al paso y
-  promoción (`e7e8q`; sin letra, promueve a dama) esto refiriendose a que, cuando estemos apunto
+  promoción (`e7e8q`; sin letra, promueve a dama) esto refiriéndose a que, cuando estemos apunto
   de promocionar a un peón debemos especificar al final del movimiento en que pieza deseamos que
   se convierta.
 - **Fin de partida:** jaque mate, ahogado, **tablas por material insuficiente**
